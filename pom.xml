@@ -27,7 +27,7 @@
             <version>0.8.10</version>
 
             <executions>
-                <!-- Step 1: prepare JaCoCo agent before tests -->
+               
                 <execution>
                     <id>prepare-agent</id>
                     <goals>
@@ -35,7 +35,7 @@
                     </goals>
                 </execution>
 
-                <!-- Step 2: generate JaCoCo report after tests -->
+               
                 <execution>
                     <id>report</id>
                     <phase>test</phase>
